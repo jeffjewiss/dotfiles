@@ -1,0 +1,15 @@
+# ~/.config/tuios/config.toml
+# Managed with GNU Stow from jeffjewiss/dotfiles.
+# Deviations from the defaults only — everything else comes from the binary.
+# Docs: https://tuios.dev/docs/configuration
+
+[appearance]
+theme = "tokyonight_storm"   # matches Ghostty's TokyoNight Night + tokyo-night-tmux
+scrollback_lines = 100000    # mirrors tmux history-limit
+preferred_shell = "/bin/zsh" # mirrors tmux default-shell
+
+[keybindings]
+leader_key = "ctrl+space"    # same muscle memory as tmux's `set -g prefix C-Space`
+
+[daemon]
+log_level = "off"
