@@ -7,10 +7,12 @@ deno = "latest"
 gh = "latest"
 rust = "latest"
 "npm:@devcontainers/cli" = "latest"
+"npm:@earendil-works/pi-coding-agent" = "latest"
+"npm:context-mode" = "latest"
 "github:agavra/tuicr" = "latest"
 atuin = "latest"
 
 [settings]
-idiomatic_version_file_enable_tools = ["node", "python", "java"]
+idiomatic_version_file_enable_tools = ["node", "python"]
 minimum_release_age = "7d"
 experimental = true
