@@ -3,5 +3,6 @@
 \.gitignore
 ^/README.*
 ^/install-.*\.sh
+!opencode/.config/opencode/AGENTS\.md
 .*\.md$
 .*\.log$
