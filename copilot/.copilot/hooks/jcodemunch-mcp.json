@@ -1,0 +1,12 @@
+{
+  "version": 1,
+  "hooks": {
+    "postToolUse": [
+      {
+        "type": "command",
+        "bash": "/Users/jjewiss/.local/bin/jcodemunch-mcp hook-copilot-posttooluse",
+        "timeoutSec": 10
+      }
+    ]
+  }
+}

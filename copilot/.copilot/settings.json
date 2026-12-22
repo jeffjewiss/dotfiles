@@ -1,0 +1,28 @@
+{
+  "allowedUrls": [
+    "https://worktrunk.dev",
+    "https://gofastmcp.com",
+    "https://learn.microsoft.com"
+  ],
+  "enabledPlugins": {},
+  "extraKnownMarketplaces": {
+    "copilot-plugins": {
+      "autoUpdate": true,
+      "source": {
+        "repo": "github/copilot-plugins",
+        "source": "github"
+      }
+    }
+  },
+  "hooks": {
+    "SessionStart": []
+  },
+  "theme": "colorblind",
+  "disabledMcpServers": [],
+  "model": "auto",
+  "footer": {
+    "showContextWindow": true,
+    "showQuota": true,
+    "showCustom": false
+  }
+}
