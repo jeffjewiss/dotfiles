@@ -32,7 +32,7 @@ update_check = false
 
 ## which search mode to use
 ## possible values: prefix, fulltext, fuzzy, skim
-# search_mode = "fuzzy"
+search_mode = "daemon-fuzzy"
 
 ## which filter mode to use
 ## possible values: global, host, session, directory
@@ -125,3 +125,16 @@ inline_height = 20
 ## Defaults to true. If enabled, upon hitting enter Atuin will immediately execute the command. Press tab to return to the shell and edit.
 # This applies for new installs. Old installs will keep the old behaviour unless configured otherwise.
 enter_accept = true
+
+[daemon]
+enabled = true
+autostart = true
+
+[threads]
+enabled = true
+
+[pty_proxy]
+enabled = true
+
+[output]
+enabled = true
